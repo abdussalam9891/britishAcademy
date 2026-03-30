@@ -1,0 +1,2820 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>British Academy — Rafiganj Aurangabad, Bihar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --navy: #0a2240;
+        --navy-deep: #061629;
+        --green: #1a5c38;
+        --green-dark: #124028;
+        --gold: #c9981a;
+        --gold-light: #edb84a;
+        --cream: #f7f4ef;
+        --warm-white: #fffef9;
+        --text: #171c2a;
+        --text-muted: #5a5f72;
+        --border: #e4ddd0;
+        --serif: "Cormorant Garamond", serif;
+        --sans: "Outfit", sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--sans);
+        color: var(--text);
+        background: var(--warm-white);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* ── TOP BAR ── */
+      .topbar {
+        background: var(--navy-deep);
+        color: #fff;
+        font-size: 12.5px;
+        padding: 7px 0;
+      }
+      .topbar-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .topbar a {
+        color: rgba(255, 255, 255, 0.82);
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        transition: color 0.2s;
+      }
+      .topbar a:hover {
+        color: #fff;
+      }
+      .topbar-left {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+      .topbar-right {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .topbar-cta {
+        background: var(--gold);
+        color: #000 !important;
+        padding: 4px 14px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 12px;
+        transition: background 0.2s !important;
+      }
+      .topbar-cta:hover {
+        background: var(--gold-light) !important;
+      }
+      .topbar svg {
+        width: 13px;
+        height: 13px;
+      }
+
+      /* ── NAVBAR ── */
+      nav {
+        background: #fff;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 2px 16px rgba(10, 34, 64, 0.07);
+      }
+      .nav-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 68px;
+      }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+      .logo-badge {
+        width: 46px;
+        height: 46px;
+        background: var(--navy);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        overflow: hidden;
+      }
+      .logo-badge span {
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        line-height: 1.1;
+        text-align: center;
+      }
+      .logo-text {
+        line-height: 1.2;
+      }
+      .logo-text strong {
+        display: block;
+        font-family: var(--serif);
+        color: var(--navy);
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .logo-text small {
+        display: block;
+        color: var(--text-muted);
+        font-size: 11.5px;
+        letter-spacing: 0.3px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 4px;
+        list-style: none;
+        align-items: center;
+      }
+      .nav-links a {
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--text-muted);
+        text-decoration: none;
+        padding: 6px 11px;
+        border-radius: 6px;
+        transition: all 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--navy);
+        background: rgba(10, 34, 64, 0.06);
+      }
+      .nav-links .active {
+        color: var(--navy);
+        font-weight: 600;
+      }
+      .nav-btn {
+        background: var(--green);
+        color: #fff !important;
+        padding: 8px 18px !important;
+        border-radius: 8px !important;
+        font-weight: 600 !important;
+        font-size: 13px !important;
+      }
+      .nav-btn:hover {
+        background: var(--green-dark) !important;
+        color: #fff !important;
+      }
+
+      /* ── HERO ── */
+      .hero {
+        min-height: 88vh;
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        background: var(--navy-deep);
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(
+            135deg,
+            rgba(6, 22, 41, 0.8) 0%,
+            rgba(10, 34, 64, 0.7) 40%,
+            rgba(6, 22, 41, 0.78) 100%
+          ),
+          url("https://bliaps.in/wp-content/uploads/2025/01/2021-08-18-1024x576.jpg")
+            center/cover no-repeat;
+      }
+      .hero-pattern {
+        position: absolute;
+        inset: 0;
+        opacity: 0.035;
+        background-image:
+          repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 44px,
+            rgba(255, 255, 255, 1) 44px,
+            rgba(255, 255, 255, 1) 45px
+          ),
+          repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 44px,
+            rgba(255, 255, 255, 1) 44px,
+            rgba(255, 255, 255, 1) 45px
+          );
+      }
+      .hero-accent {
+        position: absolute;
+        right: -80px;
+        top: -80px;
+        width: 500px;
+        height: 500px;
+        background: radial-gradient(
+          circle,
+          rgba(201, 152, 26, 0.14) 0%,
+          transparent 68%
+        );
+        pointer-events: none;
+      }
+      .hero-accent2 {
+        position: absolute;
+        left: -60px;
+        bottom: -60px;
+        width: 380px;
+        height: 380px;
+        background: radial-gradient(
+          circle,
+          rgba(26, 92, 56, 0.2) 0%,
+          transparent 68%
+        );
+        pointer-events: none;
+      }
+      .hero-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 80px 24px;
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(201, 152, 26, 0.14);
+        border: 1px solid rgba(201, 152, 26, 0.3);
+        color: var(--gold-light);
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 12.5px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        margin-bottom: 20px;
+      }
+      .hero-badge span {
+        width: 6px;
+        height: 6px;
+        background: var(--gold-light);
+        border-radius: 50%;
+        display: inline-block;
+      }
+      .hero h1 {
+        font-family: var(--serif);
+        font-size: clamp(40px, 5vw, 68px);
+        line-height: 1.08;
+        color: #fff;
+        font-weight: 700;
+        margin-bottom: 18px;
+        text-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      }
+      .hero h1 em {
+        font-style: italic;
+        color: var(--gold-light);
+      }
+      .hero-sub {
+        color: rgba(255, 255, 255, 0.86);
+        font-size: 17.5px;
+        max-width: 520px;
+        margin-bottom: 32px;
+        font-weight: 400;
+        line-height: 1.72;
+        text-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+      }
+      .hero-btns {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .btn-primary {
+        background: var(--gold);
+        color: #0a2240;
+        padding: 13px 28px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 14.5px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.2s;
+      }
+      .btn-primary:hover {
+        background: var(--gold-light);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px rgba(201, 152, 26, 0.35);
+      }
+      .btn-ghost {
+        background: transparent;
+        color: #fff;
+        padding: 13px 28px;
+        border-radius: 8px;
+        font-weight: 500;
+        font-size: 14.5px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.2s;
+        border: 1.5px solid rgba(255, 255, 255, 0.3);
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(255, 255, 255, 0.6);
+      }
+      .hero-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 32px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2px;
+      }
+      .hero-stat {
+        padding: 20px;
+        text-align: center;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .hero-stat:nth-child(2) {
+        border-right: none;
+      }
+      .hero-stat:nth-child(3) {
+        border-bottom: none;
+      }
+      .hero-stat:nth-child(4) {
+        border-right: none;
+        border-bottom: none;
+      }
+      .hero-stat-num {
+        font-family: var(--serif);
+        font-size: 38px;
+        color: #fff;
+        font-weight: 700;
+        line-height: 1;
+      }
+      .hero-stat-num span {
+        color: var(--gold-light);
+        font-size: 22px;
+      }
+      .hero-stat-label {
+        color: rgba(255, 255, 255, 0.52);
+        font-size: 12px;
+        margin-top: 6px;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+      }
+      .cbse-badge {
+        margin-top: 24px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        color: rgba(255, 255, 255, 0.75);
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-size: 12.5px;
+      }
+      .cbse-badge svg {
+        width: 16px;
+        height: 16px;
+        color: var(--gold-light);
+      }
+
+      /* ── SECTIONS SHARED ── */
+      section {
+        padding: 80px 0;
+      }
+      .section-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      .section-label {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 10px;
+      }
+      .section-title {
+        font-family: var(--serif);
+        font-size: clamp(28px, 3.5vw, 42px);
+        color: var(--navy);
+        font-weight: 700;
+        line-height: 1.22;
+      }
+      .section-title em {
+        font-style: italic;
+        color: var(--green);
+      }
+      .section-sub {
+        color: var(--text-muted);
+        max-width: 520px;
+        margin-top: 12px;
+        font-size: 15.5px;
+        line-height: 1.72;
+      }
+      .section-header {
+        margin-bottom: 48px;
+      }
+      .section-header.center {
+        text-align: center;
+      }
+      .section-header.center .section-sub {
+        margin: 12px auto 0;
+      }
+      .divider {
+        width: 48px;
+        height: 3px;
+        background: linear-gradient(90deg, var(--green), var(--gold));
+        border-radius: 2px;
+        margin-top: 14px;
+      }
+      .divider.center {
+        margin: 14px auto 0;
+      }
+
+      /* ── WHY US ── */
+      .why-us {
+        background: var(--cream);
+      }
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 24px;
+      }
+      .feature-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 30px;
+        transition: all 0.25s;
+      }
+      .feature-card:hover {
+        border-color: var(--navy);
+        box-shadow: 0 8px 32px rgba(10, 34, 64, 0.1);
+        transform: translateY(-3px);
+      }
+      .feature-icon {
+        width: 52px;
+        height: 52px;
+        background: linear-gradient(135deg, var(--navy), #1c4a80);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 16px;
+      }
+      .feature-icon svg {
+        width: 24px;
+        height: 24px;
+        color: #fff;
+      }
+      .feature-card h3 {
+        font-family: var(--serif);
+        font-size: 20px;
+        color: var(--navy);
+        margin-bottom: 8px;
+        font-weight: 700;
+      }
+      .feature-card p {
+        color: var(--text-muted);
+        font-size: 14px;
+        line-height: 1.68;
+      }
+
+      /* ── ABOUT ── */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .about-img {
+        position: relative;
+      }
+      .about-img-main {
+        width: 100%;
+        aspect-ratio: 4/3;
+        background: linear-gradient(135deg, var(--navy) 0%, #1c4a80 100%);
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .about-img-main img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .about-float-card {
+        position: absolute;
+        bottom: -20px;
+        left: -24px;
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px 20px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 200px;
+      }
+      .float-icon {
+        width: 40px;
+        height: 40px;
+        background: rgba(26, 92, 56, 0.1);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .float-icon svg {
+        width: 20px;
+        height: 20px;
+        color: var(--green);
+      }
+      .float-card-text strong {
+        display: block;
+        font-size: 18px;
+        font-family: var(--serif);
+        color: var(--navy);
+        font-weight: 700;
+      }
+      .float-card-text span {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+      .about-text .section-sub {
+        max-width: 100%;
+      }
+      .value-list {
+        margin-top: 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .value-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 16px;
+        background: var(--cream);
+        border-radius: 10px;
+        border-left: 3px solid var(--gold);
+      }
+      .value-item svg {
+        width: 18px;
+        height: 18px;
+        color: var(--green);
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .value-item p {
+        font-size: 14px;
+        color: var(--text);
+        line-height: 1.58;
+      }
+      .value-item p strong {
+        color: var(--navy);
+      }
+
+      /* ── LEADERSHIP ── */
+      .desks {
+        background: var(--cream);
+      }
+      .desks-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+      .desk-card {
+        background: #fff;
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        transition: box-shadow 0.25s;
+      }
+      .desk-card:hover {
+        box-shadow: 0 12px 40px rgba(10, 34, 64, 0.1);
+      }
+      .desk-header {
+        background: linear-gradient(135deg, var(--navy), #1c4a80);
+        padding: 28px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .desk-avatar {
+        width: 72px;
+        height: 72px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        overflow: hidden;
+      }
+      .desk-avatar span {
+        font-family: var(--serif);
+        font-size: 28px;
+        color: #fff;
+        font-weight: 700;
+      }
+      .desk-header-text h3 {
+        font-family: var(--serif);
+        color: #fff;
+        font-size: 19px;
+        font-weight: 700;
+      }
+      .desk-header-text span {
+        color: rgba(255, 255, 255, 0.65);
+        font-size: 13px;
+      }
+      .desk-body {
+        padding: 28px;
+      }
+      .desk-quote {
+        font-family: var(--serif);
+        font-size: 40px;
+        color: var(--gold);
+        line-height: 0.5;
+        display: block;
+        margin-bottom: 8px;
+      }
+      .desk-body p {
+        color: var(--text-muted);
+        font-size: 14px;
+        line-height: 1.78;
+        font-style: italic;
+      }
+      .desk-body a {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 16px;
+        color: var(--green);
+        font-weight: 600;
+        font-size: 13.5px;
+        text-decoration: none;
+      }
+      .desk-body a svg {
+        width: 14px;
+        height: 14px;
+      }
+
+      /* ── INFRASTRUCTURE ── */
+      .infra {
+        background: var(--navy-deep);
+      }
+      .infra .section-title {
+        color: #fff;
+      }
+      .infra .section-label {
+        color: var(--gold-light);
+      }
+      .infra .section-sub {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      .infra .divider {
+        background: linear-gradient(
+          90deg,
+          var(--gold-light),
+          rgba(255, 255, 255, 0.15)
+        );
+      }
+      .infra-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 16px;
+      }
+      .infra-card {
+        border-radius: 16px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        transition: all 0.25s;
+      }
+      .infra-card:hover {
+        border-color: rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateY(-3px);
+      }
+      .infra-card-img {
+        height: 160px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 52px;
+        overflow: hidden;
+      }
+      .infra-card-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s;
+      }
+      .infra-card:hover .infra-card-img img {
+        transform: scale(1.05);
+      }
+      .infra-card-body {
+        padding: 16px;
+      }
+      .infra-card-body h4 {
+        font-family: var(--serif);
+        font-size: 17px;
+        color: #fff;
+        font-weight: 700;
+      }
+      .infra-card-body p {
+        font-size: 12.5px;
+        color: rgba(255, 255, 255, 0.48);
+        margin-top: 4px;
+      }
+
+      /* ── UPDATES ── */
+      .updates-grid {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        gap: 40px;
+      }
+      .update-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .update-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 16px 0;
+        border-bottom: 1px solid var(--border);
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+      .update-item:first-child {
+        border-top: 1px solid var(--border);
+      }
+      .update-item:hover .update-title {
+        color: var(--green);
+      }
+      .update-date {
+        background: var(--navy);
+        color: #fff;
+        border-radius: 8px;
+        padding: 6px 10px;
+        text-align: center;
+        min-width: 52px;
+        flex-shrink: 0;
+      }
+      .update-date .day {
+        font-family: var(--serif);
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1;
+        display: block;
+      }
+      .update-date .month {
+        font-size: 10px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        opacity: 0.7;
+      }
+      .update-title {
+        font-size: 14.5px;
+        font-weight: 500;
+        color: var(--text);
+        line-height: 1.5;
+        transition: color 0.2s;
+      }
+      .update-type {
+        display: inline-block;
+        font-size: 11px;
+        padding: 2px 8px;
+        border-radius: 10px;
+        background: rgba(26, 92, 56, 0.1);
+        color: var(--green);
+        font-weight: 600;
+        margin-top: 4px;
+      }
+      .update-pdf {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12.5px;
+        color: var(--green);
+        margin-top: 6px;
+        font-weight: 500;
+      }
+      .update-pdf svg {
+        width: 13px;
+        height: 13px;
+      }
+      .events-card {
+        background: var(--cream);
+        border-radius: 20px;
+        padding: 28px;
+      }
+      .events-card h3 {
+        font-family: var(--serif);
+        font-size: 20px;
+        color: var(--navy);
+        margin-bottom: 20px;
+        font-weight: 700;
+      }
+      .event-item {
+        display: flex;
+        gap: 14px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+        align-items: flex-start;
+      }
+      .event-item:last-child {
+        border-bottom: none;
+      }
+      .event-dot {
+        width: 10px;
+        height: 10px;
+        background: var(--gold);
+        border-radius: 50%;
+        flex-shrink: 0;
+        margin-top: 5px;
+      }
+      .event-item p {
+        font-size: 14px;
+        color: var(--text);
+        font-weight: 500;
+        line-height: 1.4;
+      }
+      .event-item span {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+
+      /* ── TESTIMONIALS ── */
+      .testimonials {
+        background: var(--cream);
+      }
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+      }
+      .testi-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 28px;
+        border: 1px solid var(--border);
+        position: relative;
+        overflow: hidden;
+        transition: box-shadow 0.25s;
+      }
+      .testi-card:hover {
+        box-shadow: 0 8px 32px rgba(10, 34, 64, 0.1);
+      }
+      .testi-card::before {
+        content: '"';
+        position: absolute;
+        top: -10px;
+        right: 16px;
+        font-family: var(--serif);
+        font-size: 120px;
+        color: rgba(10, 34, 64, 0.04);
+        line-height: 1;
+      }
+      .stars {
+        display: flex;
+        gap: 3px;
+        margin-bottom: 14px;
+      }
+      .stars span {
+        color: var(--gold);
+        font-size: 15px;
+      }
+      .testi-card blockquote {
+        font-size: 14.5px;
+        color: var(--text-muted);
+        line-height: 1.72;
+        font-style: italic;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 1;
+      }
+      .testi-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .testi-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--navy), #1c4a80);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .testi-avatar span {
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .testi-name strong {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text);
+      }
+      .testi-name span {
+        font-size: 12.5px;
+        color: var(--text-muted);
+      }
+
+      /* ── LOCATION ── */
+      .location-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: start;
+      }
+      .map-embed {
+        background: linear-gradient(135deg, #e8f2fe, #d2e8fc);
+        border-radius: 16px;
+        overflow: hidden;
+        height: 320px;
+        border: 1px solid var(--border);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .map-placeholder {
+        text-align: center;
+        color: var(--navy);
+      }
+      .map-placeholder svg {
+        width: 48px;
+        height: 48px;
+        color: var(--navy);
+        opacity: 0.3;
+        margin-bottom: 12px;
+      }
+      .map-placeholder a {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 12px;
+        background: var(--navy);
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background 0.2s;
+      }
+      .map-placeholder a:hover {
+        background: var(--navy-deep);
+      }
+      .contact-details {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 20px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: var(--text-muted);
+      }
+      .contact-item svg {
+        width: 16px;
+        height: 16px;
+        color: var(--navy);
+        flex-shrink: 0;
+      }
+
+      /* ── CTA BANNER ── */
+      .cta-banner {
+        background: linear-gradient(
+          135deg,
+          var(--green-dark) 0%,
+          var(--green) 100%
+        );
+        padding: 72px 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .cta-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          45deg,
+          transparent,
+          transparent 20px,
+          rgba(255, 255, 255, 0.025) 20px,
+          rgba(255, 255, 255, 0.025) 21px
+        );
+      }
+      .cta-banner h2 {
+        font-family: var(--serif);
+        font-size: clamp(28px, 4vw, 44px);
+        color: #fff;
+        margin-bottom: 12px;
+        font-weight: 700;
+        position: relative;
+      }
+      .cta-banner p {
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 16px;
+        max-width: 480px;
+        margin: 0 auto 32px;
+        position: relative;
+      }
+      .cta-banner-btns {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        position: relative;
+      }
+      .btn-white {
+        background: #fff;
+        color: var(--green-dark);
+        padding: 13px 28px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 14.5px;
+        text-decoration: none;
+        transition: all 0.2s;
+      }
+      .btn-white:hover {
+        background: var(--cream);
+        transform: translateY(-1px);
+      }
+      .btn-outline-white {
+        background: transparent;
+        color: #fff;
+        padding: 13px 28px;
+        border-radius: 8px;
+        font-weight: 500;
+        font-size: 14.5px;
+        text-decoration: none;
+        border: 1.5px solid rgba(255, 255, 255, 0.4);
+        transition: all 0.2s;
+      }
+      .btn-outline-white:hover {
+        border-color: #fff;
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: var(--navy-deep);
+        color: rgba(255, 255, 255, 0.75);
+        padding: 56px 0 28px;
+      }
+      .footer-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      .footer-top {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px;
+        padding-bottom: 40px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .footer-brand p {
+        font-size: 13.5px;
+        line-height: 1.72;
+        margin-top: 14px;
+        opacity: 0.6;
+        max-width: 280px;
+      }
+      .footer-col h4 {
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+      .footer-col ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .footer-col ul a {
+        color: rgba(255, 255, 255, 0.55);
+        text-decoration: none;
+        font-size: 13.5px;
+        transition: color 0.2s;
+      }
+      .footer-col ul a:hover {
+        color: #fff;
+      }
+      .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 24px;
+        font-size: 12.5px;
+        opacity: 0.45;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      .footer-logo-badge {
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .footer-logo-badge span {
+        font-family: var(--serif);
+        font-size: 12px;
+        color: #fff;
+        font-weight: 700;
+        text-align: center;
+        line-height: 1.1;
+      }
+      .footer-logo strong {
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 15px;
+      }
+      .affil-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(201, 152, 26, 0.15);
+        border: 1px solid rgba(201, 152, 26, 0.25);
+        color: var(--gold-light);
+        padding: 5px 12px;
+        border-radius: 6px;
+        font-size: 11.5px;
+        margin-top: 10px;
+        font-weight: 500;
+      }
+
+      /* ── DISCLOSURE TABLE ── */
+      .disclosure-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13.5px;
+      }
+      .disclosure-table th {
+        background: var(--navy);
+        color: #fff;
+        padding: 10px 14px;
+        text-align: left;
+        font-weight: 600;
+        font-size: 12.5px;
+        letter-spacing: 0.3px;
+      }
+      .disclosure-table th:first-child {
+        border-radius: 8px 0 0 0;
+      }
+      .disclosure-table th:last-child {
+        border-radius: 0 8px 0 0;
+      }
+      .disclosure-table td {
+        padding: 9px 14px;
+        border-bottom: 1px solid var(--border);
+        color: var(--text);
+      }
+      .disclosure-table tr:hover td {
+        background: var(--cream);
+      }
+
+      /* ── ADMISSIONS STEPS ── */
+      .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-bottom: 48px;
+      }
+      .step-card {
+        text-align: center;
+        padding: 32px 24px;
+        background: var(--cream);
+        border-radius: 16px;
+        border: 1px solid var(--border);
+      }
+      .step-num {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        margin: 0 auto 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .step-card h3 {
+        font-family: var(--serif);
+        color: var(--navy);
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+      .step-card p {
+        color: var(--text-muted);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      /* ── FORM ── */
+      .enquiry-form {
+        background: var(--navy-deep);
+        border-radius: 20px;
+        padding: 40px;
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .enquiry-form h3 {
+        font-family: var(--serif);
+        color: #fff;
+        font-size: 24px;
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .enquiry-form p {
+        color: rgba(255, 255, 255, 0.52);
+        font-size: 14px;
+        margin-bottom: 28px;
+      }
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .form-group label {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 8px;
+        padding: 11px 14px;
+        color: #fff;
+        font-size: 14px;
+        outline: none;
+        font-family: var(--sans);
+        transition: border-color 0.2s;
+      }
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: rgba(201, 152, 26, 0.6);
+      }
+      .form-group input::placeholder {
+        color: rgba(255, 255, 255, 0.3);
+      }
+      .form-group select option {
+        background: #0d2240;
+      }
+      .form-submit {
+        margin-top: 20px;
+        background: var(--gold);
+        color: var(--navy-deep);
+        padding: 13px 28px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 14.5px;
+        border: none;
+        cursor: pointer;
+        font-family: var(--sans);
+        transition: background 0.2s;
+        width: 100%;
+      }
+      .form-submit:hover {
+        background: var(--gold-light);
+      }
+
+      /* ── VISION MISSION ── */
+      .vm-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-top: 32px;
+      }
+      .vm-card {
+        background: var(--cream);
+        border-radius: 16px;
+        padding: 28px;
+        border-left: 4px solid var(--gold);
+      }
+      .vm-card h4 {
+        font-family: var(--serif);
+        color: var(--navy);
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .vm-card p {
+        color: var(--text-muted);
+        font-size: 14.5px;
+        line-height: 1.72;
+      }
+
+      /* ── RESPONSIVE ── */
+      @media (max-width: 768px) {
+        .topbar-left span {
+          display: none;
+        }
+        .nav-links {
+          display: none;
+        }
+        .hero-inner {
+          grid-template-columns: 1fr;
+          gap: 36px;
+          padding: 60px 24px;
+        }
+        .hero-card {
+          grid-template-columns: 1fr 1fr;
+        }
+        .about-grid,
+        .desks-grid,
+        .updates-grid,
+        .location-grid {
+          grid-template-columns: 1fr;
+        }
+        .steps-grid,
+        .form-grid,
+        .vm-grid {
+          grid-template-columns: 1fr;
+        }
+        .footer-top {
+          grid-template-columns: 1fr 1fr;
+        }
+        .about-float-card {
+          display: none;
+        }
+      }
+
+      /* ── SCROLL ANIMATIONS ── */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.65s ease,
+          transform 0.65s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .fade-up:nth-child(2) {
+        transition-delay: 0.1s;
+      }
+      .fade-up:nth-child(3) {
+        transition-delay: 0.2s;
+      }
+      .fade-up:nth-child(4) {
+        transition-delay: 0.3s;
+      }
+      .fade-up:nth-child(5) {
+        transition-delay: 0.4s;
+      }
+      .fade-up:nth-child(6) {
+        transition-delay: 0.5s;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <a href="tel:+919122967446">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 15.72V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+              />
+            </svg>
+            +91 9122967446
+          </a>
+          <a href="mailto:britishacademy@yahoomail.com">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              />
+            </svg>
+            britishacademy@yahoomail.com
+          </a>
+        </div>
+        <div class="topbar-right">
+          <span style="color: rgba(255, 255, 255, 0.4); font-size: 11px"
+            >CBSE Affil. No. 330012</span
+          >
+          <a href="#admissions" class="topbar-cta">Admissions Open 2025–26</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">
+          <div class="logo-badge">
+            <img
+              src=""
+              alt="british"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+              "
+              onerror="
+                this.style.display = 'none';
+                this.parentNode.querySelector('span').style.display = 'block';
+              "
+            />
+            <span style="display: none">BA</span>
+          </div>
+          <div class="logo-text">
+            <strong>British Academy</strong>
+            <small>Rafiganj, Aurangabad, Bihar · Est. CBSE Affilated</small>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#updates">Updates</a></li>
+          <li><a href="#disclosure">Disclosure</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#admissions" class="nav-btn">Apply Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-pattern"></div>
+      <div class="hero-accent"></div>
+      <div class="hero-accent2"></div>
+      <div class="hero-inner">
+        <div>
+          <div class="hero-badge">
+            <span></span> CBSE Affiliated ·Rafiganj, Aurangabad, Bihar
+          </div>
+          <h1>Empowering <em>Future Leaders</em> Through Holistic Education</h1>
+          <p class="hero-sub">
+            A premier CBSE-affiliated institution dedicated to academic
+            excellence, values, and all-round development. Smart classrooms.
+            Experienced faculty. A community that believes every child can soar.
+          </p>
+          <div class="hero-btns">
+            <a href="#admissions" class="btn-primary">Apply for Admission</a>
+            <a href="#about" class="btn-ghost">Explore School</a>
+          </div>
+          <div class="cbse-badge">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+              />
+            </svg>
+            Affiliated to CBSE, New Delhi (up to 10+2) · Affiliation No. 330012
+          </div>
+        </div>
+        <div>
+          <div class="hero-card">
+            <div class="hero-stat">
+              <div class="hero-stat-num">10<span>+2</span></div>
+              <div class="hero-stat-label">CBSE Level</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">6<span></span></div>
+              <div class="hero-stat-label">Smart Facilities</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">Sci<span></span></div>
+              <div class="hero-stat-label">Commerce & Arts</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">100<span>%</span></div>
+              <div class="hero-stat-label">Dedication</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <div id="facilities"></div>
+    <section class="why-us" id="about">
+      <div class="section-inner">
+        <div class="section-header center">
+          <div class="section-label">Why Choose Us</div>
+          <h2 class="section-title">
+            Education That Goes <em>Beyond Textbooks</em>
+          </h2>
+          <p class="section-sub">
+            We nurture every student's potential through innovative teaching,
+            experienced educators, and a safe, inspiring environment.
+          </p>
+          <div class="divider center"></div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+            </div>
+            <h3>CBSE Curriculum Excellence</h3>
+            <p>
+              A comprehensive framework that prepares students for higher
+              education, competitive exams, and real-world challenges in an
+              evolving world.
+            </p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 14l9-5-9-5-9 5 9 5z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.083 12.083 0 01.665-6.479L12 14z"
+                />
+              </svg>
+            </div>
+            <h3>Experienced Faculty</h3>
+            <p>
+              Passionate educators who bring expertise and genuine care to every
+              classroom, ensuring each child reaches their full academic
+              potential.
+            </p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"
+                />
+              </svg>
+            </div>
+            <h3>Holistic Development</h3>
+            <p>
+              Arts, music, sports, and public speaking — we encourage balanced
+              growth so every student discovers and nurtures their unique
+              talents.
+            </p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                />
+              </svg>
+            </div>
+            <h3>Safe & Inclusive Environment</h3>
+            <p>
+              Student well-being is at the heart of our mission. A secure,
+              welcoming space where every child feels valued, respected, and
+              supported.
+            </p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+            </div>
+            <h3>Modern Infrastructure</h3>
+            <p>
+              Smart classrooms, state-of-the-art labs, well-stocked library, and
+              world-class sports facilities — all built to inspire and enable
+              learning.
+            </p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"
+                />
+              </svg>
+            </div>
+            <h3>Proven Track Record</h3>
+            <p>
+              Our students consistently excel in board examinations and
+              extracurricular activities, establishing us as a trusted name in
+               Rafiganj Aurangabad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SCHOOL -->
+    <section style="background: #fff; padding: 80px 0">
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="about-img">
+            <div class="about-img-main">
+              <img
+                src="https://bliaps.in/wp-content/uploads/2025/01/2021-08-18-1024x576.jpg"
+                alt="B.L. Indo Anglian Public School Campus"
+              />
+            </div>
+            <div class="about-float-card">
+              <div class="float-icon">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                  />
+                </svg>
+              </div>
+              <div class="float-card-text">
+                <strong>CBSE No.</strong>
+                <span>Affiliation	330012</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text">
+            <div class="section-label">About Our School</div>
+            <h2 class="section-title">
+              A Premier Institution in <em>Rafiganj, Aurangabad</em>, Bihar
+            </h2>
+            <div class="divider"></div>
+            <p class="section-sub">
+              British Academy is committed to providing quality education that
+              shapes confident, disciplined, and future-ready students in
+              Aurangabad district.
+            </p>
+            <div class="vm-grid">
+              <div class="vm-card">
+                <h4>Our Vision</h4>
+                <p>
+                  To empower young minds to become compassionate, innovative,
+                  and responsible leaders of tomorrow.
+                </p>
+              </div>
+              <div class="vm-card">
+                <h4>Our Mission</h4>
+                <p>
+                  To foster a stimulating learning environment that balances
+                  academic rigour with personal growth, nurturing students'
+                  potential for global challenges.
+                </p>
+              </div>
+            </div>
+            <div class="value-list" style="margin-top: 20px">
+              <div class="value-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+                <p>
+                  <strong>CBSE Curriculum</strong> — Classes up to 10+2 with
+                  Science, Commerce & Arts streams
+                </p>
+              </div>
+              <div class="value-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+                <p>
+                  <strong>State-of-the-Art Facilities</strong> — Smart
+                  classrooms, modern labs, library & sports complex
+                </p>
+              </div>
+              <div class="value-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+                <p>
+                  <strong>Values-Driven Education</strong> — Building character
+                  alongside academic achievement
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPAL'S DESK -->
+    <section class="desks">
+      <div class="section-inner">
+        <div class="section-header center">
+          <div class="section-label">Leadership</div>
+          <h2 class="section-title">Words From Our <em>Principal</em></h2>
+          <div class="divider center"></div>
+        </div>
+        <div style="max-width: 680px; margin: 0 auto">
+          <div class="desk-card">
+            <div class="desk-header">
+              <div class="desk-avatar"><span>I</span></div>
+              <div class="desk-header-text">
+                <h3>Sania parveen</h3>
+                <span>Principal, British Academy</span>
+              </div>
+            </div>
+            <div class="desk-body">
+              <span class="desk-quote">"</span>
+              <p>
+                Education is not merely the filling of a pail, but the lighting
+                of a fire. At British Academy, we strive to
+                ignite that curiosity in every child. Our approach emphasises
+                holistic growth, encouraging students to discover their
+                passions, think critically, and grow into confident,
+                compassionate individuals. As a proud CBSE-affiliated
+                institution, we uphold the highest standards of academic
+                excellence, blending tradition with innovation to meet the
+                demands of a rapidly changing world.
+              </p>
+              <a href="#about"
+                >Read More
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFRASTRUCTURE / FACILITIES -->
+    <section class="infra" id="gallery">
+      <div class="section-inner">
+        <div class="section-header">
+          <div class="section-label">Campus & Facilities</div>
+          <h2 class="section-title">World-Class <em>Infrastructure</em></h2>
+          <p class="section-sub" style="color: rgba(255, 255, 255, 0.55)">
+            State-of-the-art facilities thoughtfully designed to provide
+            students every opportunity to learn, grow, and thrive.
+          </p>
+          <div class="divider"></div>
+        </div>
+        <div class="infra-grid">
+          <div class="infra-card fade-up">
+            <div class="infra-card-img">
+              <img
+                src="https://bliaps.in/wp-content/uploads/2025/01/1000284_525988887462033_1196825919_n.jpg"
+                alt="Smart Classrooms"
+              />
+            </div>
+            <div class="infra-card-body">
+              <h4>Smart Classrooms</h4>
+              <p>Interactive whiteboards & projectors</p>
+            </div>
+          </div>
+          <div class="infra-card fade-up">
+            <div class="infra-card-img">
+              <img
+                src="https://bliaps.in/wp-content/uploads/2025/01/20180402_094315-1024x768.jpg"
+                alt="Laboratories"
+              />
+            </div>
+            <div class="infra-card-body">
+              <h4>Modern Laboratories</h4>
+              <p>Science, Computer & Language labs</p>
+            </div>
+          </div>
+          <div class="infra-card fade-up">
+            <div class="infra-card-img">
+              <img
+                src="https://bliaps.in/wp-content/uploads/2025/01/36513_540460942681494_1524992730_n.jpg"
+                alt="Library"
+              />
+            </div>
+            <div class="infra-card-body">
+              <h4>Library & Resource Centre</h4>
+              <p>Books, e-resources & reading areas</p>
+            </div>
+          </div>
+          <div class="infra-card fade-up">
+            <div class="infra-card-img">
+              <img
+                src="https://bliaps.in/wp-content/uploads/2025/01/2021-08-18-1024x576.jpg"
+                alt="Sports"
+              />
+            </div>
+            <div class="infra-card-body">
+              <h4>Sports & Recreation</h4>
+              <p>Indoor & outdoor sports facilities</p>
+            </div>
+          </div>
+          <div class="infra-card fade-up">
+            <div
+              class="infra-card-img"
+              style="
+                background: rgba(26, 92, 56, 0.3);
+                font-size: 52px;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              🎨
+            </div>
+            <div class="infra-card-body">
+              <h4>Arts & Music Rooms</h4>
+              <p>Dedicated creative learning spaces</p>
+            </div>
+          </div>
+          <div class="infra-card fade-up">
+            <div
+              class="infra-card-img"
+              style="
+                background: rgba(10, 34, 64, 0.5);
+                font-size: 52px;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              🎭
+            </div>
+            <div class="infra-card-body">
+              <h4>Auditorium</h4>
+              <p>Events, cultural programmes & assemblies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPDATES -->
+    <section style="background: #fff; padding: 80px 0" id="updates">
+      <div class="section-inner">
+        <div class="section-header">
+          <div class="section-label">School Notices</div>
+          <h2 class="section-title">Important <em>Updates</em></h2>
+          <div class="divider"></div>
+        </div>
+        <div class="updates-grid">
+          <div>
+            <div class="update-list">
+              <div class="update-item">
+                <div class="update-date">
+                  <span class="day">31</span><span class="month">Aug</span>
+                </div>
+                <div>
+                  <div class="update-title">
+                    Parent-Teacher Meeting — Session 2024–25
+                  </div>
+                  <span class="update-type">Circular</span>
+                  <div class="update-pdf">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                      />
+                    </svg>
+                    Download PDF
+                  </div>
+                </div>
+              </div>
+              <div class="update-item">
+                <div class="update-date">
+                  <span class="day">01</span><span class="month">Jan</span>
+                </div>
+                <div>
+                  <div class="update-title">
+                    New Batch Enrolments Open for Session 2025–26
+                  </div>
+                  <span class="update-type">Admissions</span>
+                  <div class="update-pdf">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                      />
+                    </svg>
+                    Download PDF
+                  </div>
+                </div>
+              </div>
+              <div class="update-item">
+                <div class="update-date">
+                  <span class="day">15</span><span class="month">Dec</span>
+                </div>
+                <div>
+                  <div class="update-title">
+                    National Science Olympiad Results — Top Performers
+                    Recognised
+                  </div>
+                  <span class="update-type">Achievement</span>
+                </div>
+              </div>
+              <div class="update-item">
+                <div class="update-date">
+                  <span class="day">26</span><span class="month">Jan</span>
+                </div>
+                <div>
+                  <div class="update-title">
+                    Republic Day Celebration — Flag Hoisting & Cultural
+                    Programme
+                  </div>
+                  <span class="update-type">Event</span>
+                </div>
+              </div>
+              <div class="update-item">
+                <div class="update-date">
+                  <span class="day">15</span><span class="month">Feb</span>
+                </div>
+                <div>
+                  <div class="update-title">
+                    CBSE Class X & XII Board Examinations Begin
+                  </div>
+                  <span class="update-type">Exam</span>
+                  <div class="update-pdf">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                      />
+                    </svg>
+                    Download Datesheet
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#"
+              style="
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                margin-top: 20px;
+                color: var(--green);
+                font-weight: 600;
+                font-size: 14px;
+                text-decoration: none;
+              "
+            >
+              View All Updates
+              <svg
+                width="14"
+                height="14"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg>
+            </a>
+          </div>
+          <div class="events-card">
+            <h3>Upcoming Events</h3>
+            <div class="event-item">
+              <div class="event-dot"></div>
+              <div>
+                <p>Annual Sports Day</p>
+                <span>April 2025</span>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-dot" style="background: var(--green)"></div>
+              <div>
+                <p>Parent-Teacher Meeting</p>
+                <span>March 2025</span>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-dot" style="background: var(--navy)"></div>
+              <div>
+                <p>Science Olympiad Preparation</p>
+                <span>Ongoing</span>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-dot"></div>
+              <div>
+                <p>Annual Prize Distribution</p>
+                <span>April 2025</span>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-dot" style="background: var(--green)"></div>
+              <div>
+                <p>Independence Day Celebration</p>
+                <span>August 15, 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="section-inner">
+        <div class="section-header center">
+          <div class="section-label">What Parents Say</div>
+          <h2 class="section-title">
+            Trusted by <em>Families</em> Across Rafiganj
+          </h2>
+          <div class="divider center"></div>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testi-card fade-up">
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <blockquote>
+              "My daughter has been studying here for four years and the
+              difference in her confidence and academic performance is
+              remarkable. The teachers genuinely invest in each child. We could
+              not have made a better choice for her schooling."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar"><span>R</span></div>
+              <div class="testi-name">
+                <strong>Rajesh Kumar</strong><span>Parent · Class VIII</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card fade-up">
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <blockquote>
+              "The smart classrooms and modern labs here are something I did not
+              expect to find in Rafiganj. My son loves the science lab
+              sessions. The school's focus on practical learning alongside
+              theory is exactly what today's children need."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar"><span>S</span></div>
+              <div class="testi-name">
+                <strong>Sunita Verma</strong
+                ><span>Parent · Class X (Science)</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card fade-up">
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <blockquote>
+              "British Academy has been consistent in its approach to both
+              academics and values. The school communicates well with parents
+              and the faculty is always approachable. My children are happy
+              here, and that says everything."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar"><span>M</span></div>
+              <div class="testi-name">
+                <strong>Manoj Singh</strong><span>Parent · Classes V & IX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMISSIONS -->
+    <section style="background: #fff; padding: 80px 0" id="admissions">
+      <div class="section-inner">
+        <div class="section-header center">
+          <div class="section-label">Admissions 2025–26</div>
+          <h2 class="section-title">How to <em>Enrol</em> Your Child</h2>
+          <p class="section-sub">
+            Simple 3-step process. Limited seats — act early to secure your
+            child's place.
+          </p>
+          <div class="divider center"></div>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num" style="background: var(--navy)">1</div>
+            <h3>Enquiry</h3>
+            <p>
+              Call us or fill the enquiry form below. Our team will share full
+              admission details and available seats.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num" style="background: var(--green)">2</div>
+            <h3>Visit & Interaction</h3>
+            <p>
+              Visit our campus with your child. A simple interaction or
+              assessment is held for Classes III and above.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num" style="background: var(--gold)">3</div>
+            <h3>Confirm Seat</h3>
+            <p>
+              Submit documents and pay the admission fee. Your child's journey
+              at British Academy begins!
+            </p>
+          </div>
+        </div>
+        <div class="enquiry-form">
+          <h3>Admission Enquiry</h3>
+          <p>Fill this form and we'll contact you within 24 hours.</p>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Parent / Guardian Name</label>
+              <input type="text" placeholder="Your full name" />
+            </div>
+            <div class="form-group">
+              <label>Mobile Number</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" />
+            </div>
+            <div class="form-group">
+              <label>Child's Name</label>
+              <input type="text" placeholder="Student's full name" />
+            </div>
+            <div class="form-group">
+              <label>Reason for Enquiry</label>
+              <select>
+                <option value="">Select Reason</option>
+                <option>Admission</option>
+                <option>Facilities</option>
+                <option>General</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Applying for Class</label>
+              <select>
+                <option value="">Select Class</option>
+                <option>Nursery / KG</option>
+                <option>Class I</option>
+                <option>Class II</option>
+                <option>Class III</option>
+                <option>Class IV – V</option>
+                <option>Class VI – VIII</option>
+                <option>Class IX</option>
+
+
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message (Optional)</label>
+              <input type="text" placeholder="Any specific question?" />
+            </div>
+          </div>
+          <button class="form-submit">Submit Enquiry</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section style="background: var(--cream); padding: 80px 0" id="contact">
+      <div class="section-inner">
+        <div class="section-header">
+          <div class="section-label">Find Us</div>
+          <h2 class="section-title">Location & <em>Contact</em></h2>
+          <div class="divider"></div>
+        </div>
+        <div class="location-grid">
+          <div>
+            <div class="map-embed">
+              <div class="map-placeholder">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+                <p
+                  style="font-weight: 600; color: var(--navy); font-size: 16px"
+                >
+                  Rafiganj, Aurangabad
+                </p>
+                <p>Bihar — 824125</p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=British+Academy+Rafiganj+Aurangabad+Bihar"
+                  target="_blank"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
+                  </svg>
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+            <div class="contact-details">
+              <div class="contact-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+                Rafiganj, Aurangabad, Bihar
+              </div>
+              <div class="contact-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 15.72V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                  />
+                </svg>
+                +91 9122967446 &nbsp;|&nbsp; +91 9122967446
+              </div>
+              <div class="contact-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                  />
+                </svg>
+                british@yahoomail.com
+              </div>
+              <div class="contact-item">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                Mon–Sat &nbsp; 9:00 AM – 2:00 PM &nbsp;|&nbsp; Sunday: Closed
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3
+              style="
+                font-family: var(--serif);
+                color: var(--navy);
+                font-size: 22px;
+                margin-bottom: 16px;
+                font-weight: 700;
+              "
+            >
+              School Particulars
+            </h3>
+            <table class="disclosure-table">
+              <thead>
+                <tr>
+                  <th>Detail</th>
+                  <th>Information</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>School Name</td>
+                  <td>British Academy</td>
+                </tr>
+                <tr>
+                  <td>CBSE Affiliation No.</td>
+                  <td>330012</td>
+                </tr>
+                <tr>
+                  <td>School Code</td>
+                  <td>65264</td>
+                </tr>
+                <tr>
+                  <td>Principal</td>
+                  <td>Sania parveen</td>
+                </tr>
+                <tr>
+                  <td>Address</td>
+                  <td>Rafiganj, Aurangabad (Bihar)</td>
+                </tr>
+                <tr>
+                  <td>Contact</td>
+                  <td>9122967446 / 9006143335</td>
+                </tr>
+                <tr>
+                  <td>Email</td>
+                  <td>britishacademy@yahoomail.com</td>
+                </tr>
+                <tr>
+                  <td>Office Hours</td>
+                  <td>Mon – Sat, 9:00 AM – 2:00 PM</td>
+                </tr>
+              </tbody>
+            </table>
+            <div
+              style="
+                margin-top: 20px;
+                padding: 16px;
+                background: #fff;
+                border-radius: 12px;
+                border: 1px solid var(--border);
+              "
+            >
+              <p
+                style="
+                  font-size: 13.5px;
+                  color: var(--text-muted);
+                  line-height: 1.6;
+                "
+              >
+                📱 For WhatsApp enquiries, message us at
+                <strong style="color: var(--navy)">+91 62067 17779</strong>
+                between 9 AM – 2 PM on school days.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANDATORY DISCLOSURE -->
+    <section style="background: #fff; padding: 80px 0" id="disclosure">
+      <div class="section-inner">
+        <div class="section-header">
+          <div class="section-label">Transparency</div>
+          <h2 class="section-title">Mandatory Public <em>Disclosure</em></h2>
+          <p class="section-sub">
+            As per CBSE requirements, the following information is disclosed
+            publicly for transparency.
+          </p>
+          <div class="divider"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px">
+          <div>
+            <h4
+              style="
+                font-family: var(--serif);
+                color: var(--navy);
+                font-size: 18px;
+                margin-bottom: 14px;
+                font-weight: 700;
+              "
+            >
+              A. General Information
+            </h4>
+            <table class="disclosure-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Information</th>
+                  <th>Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>School Name</td>
+                  <td>British Academy</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Affiliation No.</td>
+                  <td>330012</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>School Code</td>
+                  <td>65264</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Address</td>
+                  <td>Rafiganj, Aurangabad</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Principal</td>
+                  <td>Sania parveen</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>Email</td>
+                  <td>britishacademy@yahoomail.com</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>Contact</td>
+                  <td>9122967446</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h4
+              style="
+                font-family: var(--serif);
+                color: var(--navy);
+                font-size: 18px;
+                margin-bottom: 14px;
+                font-weight: 700;
+              "
+            >
+              B. Documents & Information
+            </h4>
+            <table class="disclosure-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Document</th>
+                  <th>Link</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Land Certificate</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Building Safety Certificate</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Fire Safety Certificate</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Fee Structure</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Board Results</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>Academic Calendar</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>SMC & PTA List</td>
+                  <td>
+                    <a
+                      href="https://bliaps.in/mandatory-public-disclosure/"
+                      target="_blank"
+                      style="color: var(--green); font-weight: 600"
+                      >View</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="section-inner">
+        <h2>Admissions Open for 2025–26</h2>
+        <p>
+          Give your child the best foundation for life. Limited seats available
+          — apply today.
+        </p>
+        <div class="cta-banner-btns">
+          <a href="#admissions" class="btn-white">Apply Now</a>
+          <a href="tel:+91 9122967446" class="btn-white"
+            >Call: +91 9122967446</a
+          >
+          <a
+            href="https://wa.me/919122967446"
+            target="_blank"
+            class="btn-outline-white"
+            >WhatsApp Us</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="footer-logo-badge"><span>BL</span></div>
+              <strong>British Academy</strong>
+            </div>
+            <p>
+              A premier CBSE-affiliated institution committed to academic
+              excellence, holistic development, and building the future leaders
+              of Bihar from Rafiganj, Aurangabad.
+            </p>
+            <div class="affil-badge">
+              ✓ CBSE Affiliated · No. 330012 · Code 65264
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#facilities">Our Facilities</a></li>
+              <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#updates">Updates</a></li>
+              <li><a href="#disclosure">Public Disclosure</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Academics</h4>
+            <ul>
+              <li><a href="#">CBSE Curriculum</a></li>
+              <li><a href="#">Fee Structure</a></li>
+              <li><a href="#">Academic Calendar</a></li>
+              <li><a href="#">School Timings</a></li>
+              <li><a href="#">Rules & Discipline</a></li>
+              <li><a href="#">Board Results</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="#">Rafiganj, Aurangabad</a></li>
+              <li><a href="#">Bihar</a></li>
+              <li><a href="tel:+916206717779">+91 9122967446</a></li>
+              <li><a href="tel:+916186224694">+91 919006143335</a></li>
+              <li>
+                <a href="https://wa.me/919122967446" target="_blank"
+                  >WhatsApp</a
+                >
+              </li>
+              <li>
+                <a href="mailto:britishacademy@yahoomail.com"
+                  >Email Us</a
+                >
+              </li>
+              <li>
+                <a href="https://cbse.gov.in" target="_blank">CBSE Website →</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© 2025 Rafiganj, Aurangabad, Bihar. All
+            rights reserved.</span
+          >
+          <span> <p style="margin-top:6px; font-size:13px;">
+    Designed by
+    <a href="https://wa.me/919006143335" target="_blank"
+       style="color:#F0C84A; text-decoration:none; font-weight:600;">
+       Abdus
+    </a>
+  </p></span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Scroll animations
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("visible");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      document
+        .querySelectorAll(".fade-up")
+        .forEach((el) => observer.observe(el));
+
+      // Smooth nav active state
+      const sections = document.querySelectorAll("section[id], div[id]");
+      const navLinks = document.querySelectorAll(".nav-links a");
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((s) => {
+          if (window.scrollY >= s.offsetTop - 100) current = s.id;
+        });
+        navLinks.forEach((a) => {
+          a.classList.remove("active");
+          if (a.getAttribute("href") === "#" + current)
+            a.classList.add("active");
+        });
+      });
+
+      // Form focus effects
+      document
+        .querySelectorAll(".form-group input, .form-group select")
+        .forEach((el) => {
+          el.addEventListener("focus", function () {
+            this.style.borderColor = "rgba(201,152,26,0.6)";
+          });
+          el.addEventListener("blur", function () {
+            this.style.borderColor = "rgba(255,255,255,0.12)";
+          });
+        });
+    </script>
+  </body>
+</html>
